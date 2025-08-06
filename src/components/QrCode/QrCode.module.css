@@ -25,3 +25,19 @@
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
 }
+
+.downloadButton{
+  background-color: #689f38;
+  color: white;
+  width: 45%;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.copyButton{
+  background-color: red;
+  color: white;
+  width: 45%;
+  padding: 10px 20px;
+  border-radius: 5px;
+}

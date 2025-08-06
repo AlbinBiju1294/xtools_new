@@ -1,4 +1,5 @@
 import LowerNavbar from "../../components/LowerNavbar/LowerNavbar";
+import Footer from "../Footer/Footer";
 import styles from "./AppLayout.module.css";
 
 interface LayoutProps {
@@ -12,6 +13,7 @@ const AppLayout: React.FC<LayoutProps> = ({ children }) => {
     <>
       <LowerNavbar />
       {children}
+      <Footer/>
     </>
   );
 };
